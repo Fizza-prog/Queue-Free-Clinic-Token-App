@@ -38,6 +38,14 @@ export default function HomeScreen() {
             onPress={() => router.push("/clinics")}
           />
         </View>
+
+        <View style={styles.spacing}>
+          <CustomButton
+            title="My Token"
+            backgroundColor={Colors.success}
+            onPress={() => router.push("/my-token")}
+          />
+        </View>
       </View>
 
       <Text style={styles.note}>Simple. Smart. Queue-Free.</Text>
