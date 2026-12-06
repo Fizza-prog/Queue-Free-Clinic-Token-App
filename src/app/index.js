@@ -10,13 +10,10 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.logo}>Q</Text>
-
       <Text style={styles.title}>Queue-Free Clinic</Text>
-
       <Text style={styles.subtitle}>
         Clinic Queue Management App
       </Text>
-
       <Text style={styles.description}>
         Book your clinic token and save your waiting time.
       </Text>
@@ -27,11 +24,18 @@ export default function HomeScreen() {
           onPress={() => router.push("/login")}
         />
 
-        <View style={styles.buttonSpacing}>
+        <View style={styles.spacing}>
           <CustomButton
             title="Create Account"
             backgroundColor={Colors.secondary}
             onPress={() => router.push("/register")}
+          />
+        </View>
+
+        <View style={styles.spacing}>
+          <CustomButton
+            title="Browse Clinics"
+            onPress={() => router.push("/clinics")}
           />
         </View>
       </View>
@@ -79,16 +83,16 @@ const styles = StyleSheet.create({
     color: Colors.textSecondary,
     textAlign: "center",
     lineHeight: 22,
-    marginBottom: 40,
+    marginBottom: 35,
   },
   buttons: {
     width: "100%",
   },
-  buttonSpacing: {
+  spacing: {
     marginTop: 14,
   },
   note: {
-    marginTop: 35,
+    marginTop: 30,
     fontSize: 13,
     color: Colors.textSecondary,
   },
